@@ -1,0 +1,28 @@
+{
+  "segments": [
+    {
+      "words": [
+        {
+          "start": 0.1,
+          "end": 0.6,
+          "word": "Suddenly"
+        },
+        {
+          "start": 0.78,
+          "end": 1.02,
+          "word": "the"
+        },
+        {
+          "start": 1.08,
+          "end": 1.6,
+          "word": "crowd"
+        },
+        {
+          "start": 2.04,
+          "end": 2.67,
+          "word": "exploded"
+        }
+      ]
+    }
+  ]
+}
